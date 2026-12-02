@@ -425,6 +425,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - When a project is opened, the resource browser expands its first level
 - Concept container editing follows the single containment (CORE-F-19): the inspector shows the VirtualModel of a root concept, the container selector lists the VirtualModel and its nested concepts only, and a concept can no longer be moved into another VirtualModel or into one of its own nested concepts
 - The VirtualModel creation wizards offer the templates of the technology adapters and insert their configuration steps (CORE-F-30)
+- Fixed: a concept created from the FML editor is now sorted at its place in the browser and highlighted when selected
+- The dialog saving the modified resources opens with its Save button focused (usable with the keyboard only)
 
 ## openflexo-packaging
 
