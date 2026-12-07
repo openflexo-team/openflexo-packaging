@@ -108,6 +108,10 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - http-server: an assignation of a behaviour accepts the name of an argument and `this.name` for a property (CORE-F-14)
 - gina-http, the HTTP bridge of the GINA technology adapter, is removed with it
 
+## pamela-editor (2.0)
+
+- Native installers of the PAMELA Editor (.dmg, .exe, .deb, .rpm, portable archive), built with jpackage by a GitHub workflow; application icon at every size; user manual in the repository (PEDIT-F-1)
+
 ## openflexo-core
 
 - FML names are a single kind of identifier: their case no longer matters, so `UML` or `A` can name a concept (CORE-F-5)
@@ -433,6 +437,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FlexoMaintainer includes the CSV technology adapter
 - The Designer, Headless and Server distributions include the CSV and Markdown technology adapters (FlexoMaintainer through the Designer)
 - The Designer, Headless and Server distributions include the MCP technology adapter
+- Fixed: the `SHA256SUMS` published with the installers listed itself, so checking it always reported a failure (PKG-D-1)
 
 ## openflexo-mcp
 

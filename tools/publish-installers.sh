@@ -149,7 +149,10 @@ for pair in Linux:installers-Linux Mac:installers-macOS Windows:installers-Windo
        -exec cp {} "$stage/$os/" \;
   count="$(find "$stage/$os" -type f | wc -l | tr -d ' ')"
   [ "$count" -gt 0 ] || die "no installer found in $artifact"
-  ( cd "$stage/$os" && { sha256sum -- * 2>/dev/null || shasum -a 256 -- * ; } > SHA256SUMS )
+  # Written outside the directory, then moved in: a redirection to SHA256SUMS inside it creates the file before `*` is
+  # expanded, and the list then holds a line for itself that can never verify (PKG-D-1)
+  ( cd "$stage/$os" && { sha256sum -- * 2>/dev/null || shasum -a 256 -- * ; } > "$stage/$os.sha256" ) &&
+    mv "$stage/$os.sha256" "$stage/$os/SHA256SUMS"
   echo "Staged $os: $count file(s)"
   ls -l "$stage/$os" | sed 's/^/    /'
 done
