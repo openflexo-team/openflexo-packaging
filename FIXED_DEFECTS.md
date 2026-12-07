@@ -9,6 +9,8 @@ verified, the cause and the fix. Identifiers `PKG-D-<n>`, never reused.
 
 ### PKG-D-1 — Every published `SHA256SUMS` lists itself, so its check always fails  ·  `DONE`
 
+**GitHub:** [openflexo-team/openflexo-packaging#3](https://github.com/openflexo-team/openflexo-packaging/issues/3)
+
 **Symptom.** Each `SHA256SUMS` written by `tools/publish-installers.sh` next to the installers on downloads.openflexo.org ends with a
 line for `SHA256SUMS` itself, whose hash is that of the file while it was being written. `sha256sum -c SHA256SUMS` therefore always
 reports one failure, even when every installer is intact. Seen on 2026-12-07 in
