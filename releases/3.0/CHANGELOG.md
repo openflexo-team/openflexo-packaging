@@ -45,6 +45,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The scenarios of the test harness can have several steps on the same document
 - New: a printed value can keep the text it was parsed from as long as it does not change, instead of being written again in its normalized form (P2PP-F-2)
 - The method in which a node declares how it is printed is renamed `definePrettyPrint` (it was `preparePrettyPrint`)
+- Fixed: several items added at once at the end of a list (imports of an FML unit) come out in their order, each on its own row (P2PP-D-15)
 
 ## connie (2.1.0)
 
@@ -126,6 +127,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: saving an FML unit no longer rewrites the expressions and types nobody edited: spacing, parentheses, qualified names, `log("x")`, argument and `where` lists and annotation values stay as written (CORE-D-33, CORE-D-65)
 - An expression typed in an inspector is written in the FML text as it was typed (`1+2`, not `1 + 2`) (CORE-D-33, CONNIE-F-3)
 - An FML compilation unit can import a VirtualModel, top-level or contained, with or without an alias, from `New > VirtualModel import` (CORE-F-31)
+- An FML compilation unit can import an element of a resource of any technology (an OWL class, an XSD type…) from `New > Element import`, choosing the technology, the type of resource, the resource and the element; the import of the resource is declared too, and both aliases are editable (CORE-F-32)
 - Fixed: creating or renaming a concept in a unit that imports another one importing it back no longer overflows the stack (CORE-D-44)
 - Fixed: a renamed concept, constructor or property is written with its new name in the expressions that use it, in the FML text and in the text of the bindings, also after several renames (CORE-D-67)
 - Fixed: a call of a behaviour renamed twice in a row no longer keeps the intermediate name (CORE-D-71)
@@ -310,6 +312,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 ## openflexo-owl
 
 - The OWL edition actions and selects raise typed FML errors (no ontology, duplicate URI, a statement without subject or object…) instead of returning null after a warning (OWL-F-1, CORE-F-11)
+- The classes, properties and individuals of an ontology can be chosen in `New > Element import` (CORE-F-32)
 
 ## openflexo-csv
 
@@ -359,6 +362,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: saving an XML document silently did nothing; a free XML document is now written back (XML-D-3); a typed one (conform to an XSD) is still not written, and a warning now says so (XML-D-4)
 - Fixed: changing a property of a typed XML element or an attribute of a free one did not mark the document modified (XML-D-5)
 - The adapter logs its failures instead of printing them, and its classes and packages are documented
+- The complex types of an XSD metamodel can be chosen in `New > Element import` (CORE-F-32)
 
 ## Localization (several repositories)
 
@@ -435,6 +439,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The VirtualModel creation wizards offer the templates of the technology adapters and insert their configuration steps (CORE-F-30)
 - Fixed: a concept created from the FML editor is now sorted at its place in the browser and highlighted when selected
 - The dialog saving the modified resources opens with its Save button focused (usable with the keyboard only)
+- A technology adapter can declare selectors of the elements of its resources, used by `New > Element import` (CORE-F-32)
 
 ## openflexo-packaging
 
