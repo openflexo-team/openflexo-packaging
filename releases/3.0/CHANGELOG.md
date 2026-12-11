@@ -126,6 +126,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: saving an FML unit no longer rewrites the expressions and types nobody edited: spacing, parentheses, qualified names, `log("x")`, argument and `where` lists and annotation values stay as written (CORE-D-33, CORE-D-65)
 - An expression typed in an inspector is written in the FML text as it was typed (`1+2`, not `1 + 2`) (CORE-D-33, CONNIE-F-3)
 - An FML compilation unit can import a VirtualModel, top-level or contained, with or without an alias, from `New > VirtualModel import` (CORE-F-31)
+- Fixed: creating or renaming a concept in a unit that imports another one importing it back no longer overflows the stack (CORE-D-44)
 - Fixed: a renamed concept, constructor or property is written with its new name in the expressions that use it, in the FML text and in the text of the bindings, also after several renames (CORE-D-67)
 - Fixed: a call of a behaviour renamed twice in a row no longer keeps the intermediate name (CORE-D-71)
 - Fixed: a concept-typed role declared without `with` (`ConceptB b;`) is no longer written back with `with ConceptInstance()`, and a role written `with FlexoConceptInstanceRole` keeps its text (CORE-D-33)
@@ -199,6 +200,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Creating a VirtualModel: `New > Virtual model` is a single entry (no more sub-menu); its wizard first offers a plain VirtualModel or a template contributed by a technology adapter, whose own steps follow (CORE-F-30)
 - Fixed: creating a FlexoConcept while its VirtualModel is shown in the FML editor could freeze the application (CORE-D-102)
 - Fixed: generating a creation scheme for a new concept now produces the anonymous `create() { }` instead of `create::_create() { }`
+- FML editor: `New` menu entries are clearer: `Top-level VirtualModel` and `Contained VirtualModel` (FML unit icon with a "+"), `Use declaration` and `Type declaration` (moved from the advanced actions); `VirtualModel import` has the FML unit icon with the import arrow
 
 ## openflexo-diagram
 
@@ -400,6 +402,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Validate project is also available from the contextual menu of the project (CORE-F-13)
 - FML editor: selecting an object that spans several lines highlights only its identifier (concept, virtual model) or its signature (behaviour), and nothing for the compilation unit
 - FML editor: re-indentation moves to Cmd/Ctrl+Shift+F, Cmd/Ctrl+I being the shortcut of the inspector
+- Fixed: FML editor: after an edit made from the model (a wizard, the inspector) that adds or removes lines, selecting an object highlights its own place in the text, not a shifted zone (UI-D-9)
 - The application starts on Java runtimes without a `jmods` directory (JDK 25, some JREs); the class completion of the FML editor reads the runtime image (UI-D-3)
 - All repositories build with Gradle 9.8.2 (wrapper); the dependency helpers of the build plugin are no longer a project convention (`openflexo(name)` is `openflexoModule(name)`), the applications declare `application { mainClass }`
 - SableCC plugin 1.4.0: works with Gradle 9, and a parser can be generated several times in a row without error (SABLECC-D-1)
