@@ -125,6 +125,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - A resource whose VirtualModel, required resource or technology adapter cannot be found is marked as in error at the resource layer, without being loaded (red cross in the browsers, message in the tooltip, listed by Validate project), instead of opening a modal dialog (CORE-F-13)
 - Fixed: saving an FML unit no longer rewrites the expressions and types nobody edited: spacing, parentheses, qualified names, `log("x")`, argument and `where` lists and annotation values stay as written (CORE-D-33, CORE-D-65)
 - An expression typed in an inspector is written in the FML text as it was typed (`1+2`, not `1 + 2`) (CORE-D-33, CONNIE-F-3)
+- An FML compilation unit can import a VirtualModel, top-level or contained, with or without an alias, from `New > VirtualModel import` (CORE-F-31)
 - Fixed: a renamed concept, constructor or property is written with its new name in the expressions that use it, in the FML text and in the text of the bindings, also after several renames (CORE-D-67)
 - Fixed: a call of a behaviour renamed twice in a row no longer keeps the intermediate name (CORE-D-71)
 - Fixed: a concept-typed role declared without `with` (`ConceptB b;`) is no longer written back with `with ConceptInstance()`, and a role written `with FlexoConceptInstanceRole` keeps its text (CORE-D-33)
