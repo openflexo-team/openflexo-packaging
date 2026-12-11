@@ -46,6 +46,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - New: a printed value can keep the text it was parsed from as long as it does not change, instead of being written again in its normalized form (P2PP-F-2)
 - The method in which a node declares how it is printed is renamed `definePrettyPrint` (it was `preparePrettyPrint`)
 - Fixed: several items added at once at the end of a list (imports of an FML unit) come out in their order, each on its own row (P2PP-D-15)
+- Fixed: items added at the end of a list in the same edit as a removal or a move of its items are written at their place (P2PP-D-16)
 
 ## connie (2.1.0)
 
