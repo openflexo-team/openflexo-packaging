@@ -50,6 +50,13 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: removing the last item of a delimited list (the values of a B set, the arguments of a call) no longer leaves its separator, nor the indentation of the last row of an indented list (P2PP-D-17)
 - Overlapping modifications of a derived text are detected: an error in the tests, a warning naming them in the applications; the test bench combines two edits of a list in one update (P2PP-F-3)
 - Fixed: in a node holding two lists of the same type (the return values and the parameters of a B operation, a function and its arguments), an edit of one list no longer damages the other (P2PP-D-19)
+- A parsed list is updated as a whole: its items, separators and comments are written again in the order of the model, as one change (P2PP-F-3); fixed with it:
+  - removing the first item with an addition in front or a move no longer leaves a separator in front (P2PP-D-18)
+  - replacing every item of a delimited list writes them between its delimiters once (P2PP-D-20)
+  - removing the last item while another is moved to the front keeps the separators (P2PP-D-21)
+  - removing the last item keeps the end-of-row comment of the item before (P2PP-D-23)
+  - removing the first item of a B list separated by "," no longer leaves a space (P2PP-D-24)
+  - a comment on the row above an item or at the end of its row is now moved and removed with the item
 
 ## connie (2.1.0)
 
