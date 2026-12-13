@@ -48,6 +48,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: several items added at once at the end of a list (imports of an FML unit) come out in their order, each on its own row (P2PP-D-15)
 - Fixed: items added at the end of a list in the same edit as a removal or a move of its items are written at their place (P2PP-D-16)
 - Fixed: removing the last item of a delimited list (the values of a B set, the arguments of a call) no longer leaves its separator, nor the indentation of the last row of an indented list (P2PP-D-17)
+- Overlapping modifications of a derived text are detected: an error in the tests, a warning naming them in the applications; the test bench combines two edits of a list in one update (P2PP-F-3)
+- Fixed: in a node holding two lists of the same type (the return values and the parameters of a B operation, a function and its arguments), an edit of one list no longer damages the other (P2PP-D-19)
 
 ## connie (2.1.0)
 
