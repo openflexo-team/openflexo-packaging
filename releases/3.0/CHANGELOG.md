@@ -47,6 +47,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The method in which a node declares how it is printed is renamed `definePrettyPrint` (it was `preparePrettyPrint`)
 - Fixed: several items added at once at the end of a list (imports of an FML unit) come out in their order, each on its own row (P2PP-D-15)
 - Fixed: items added at the end of a list in the same edit as a removal or a move of its items are written at their place (P2PP-D-16)
+- Fixed: removing the last item of a delimited list (the values of a B set, the arguments of a call) no longer leaves its separator, nor the indentation of the last row of an indented list (P2PP-D-17)
 
 ## connie (2.1.0)
 
