@@ -57,6 +57,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
   - removing the last item keeps the end-of-row comment of the item before (P2PP-D-23)
   - removing the first item of a B list separated by "," no longer leaves a space (P2PP-D-24)
   - a comment on the row above an item or at the end of its row is now moved and removed with the item
+- Fixed: re-indentation puts a closing `}`, `)` or `]` on its own row back at the depth of the row that opened it, and a comment at the depth of the row it precedes (P2PP-D-22)
 
 ## connie (2.1.0)
 
