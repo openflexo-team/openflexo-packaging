@@ -213,6 +213,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: the cached information of a FML unit (dependencies, technologies, concepts) is refreshed after the file is edited outside the application; loading a unit no longer parses its file twice (CORE-D-100)
 - Creating a VirtualModel: `New > Virtual model` is a single entry (no more sub-menu); its wizard first offers a plain VirtualModel or a template contributed by a technology adapter, whose own steps follow (CORE-F-30)
 - Fixed: creating a FlexoConcept while its VirtualModel is shown in the FML editor could freeze the application (CORE-D-102)
+- Fixed: an FML unit can no longer import a concept or another object of another unit by its identifier, which pointed to the wrong object once reloaded; validation reports such an import and asks to import the VirtualModel instead (CORE-D-103)
 - Fixed: generating a creation scheme for a new concept now produces the anonymous `create() { }` instead of `create::_create() { }`
 - FML editor: `New` menu entries are clearer: `Top-level VirtualModel` and `Contained VirtualModel` (FML unit icon with a "+"), `Use declaration` and `Type declaration` (moved from the advanced actions); `VirtualModel import` has the FML unit icon with the import arrow
 
