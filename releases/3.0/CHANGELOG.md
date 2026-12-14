@@ -458,6 +458,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: a concept created from the FML editor is now sorted at its place in the browser and highlighted when selected
 - The dialog saving the modified resources opens with its Save button focused (usable with the keyboard only)
 - A technology adapter can declare selectors of the elements of its resources, used by `New > Element import` (CORE-F-32)
+- FML editor: "Comment / uncomment" (context menu, Cmd/Ctrl+7, or Cmd/Ctrl+/ on keyboards with a `/` key) comments or uncomments the selected lines with `//` (UI-F-3)
 - FML editor: one contextual menu for the text and the FML objects: the actions of the object under the click, a submenu per enclosing behaviour, concept and virtual model, then the text and source commands; the inspector follows the caret (UI-F-6)
 - FML editor: a change made to the model elsewhere is undone from the text in one step; while the text has the focus the Edit menu acts on the text, and copying FML objects in a browser also copies their FML text (UI-F-6)
 - The folder chooser of the wizards no longer lists the directories of resources (VirtualModels, instances, projects); an open project is offered by its root; in the `Instantiate` wizard it shows folders only (UI-F-7)
