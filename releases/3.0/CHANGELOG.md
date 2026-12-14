@@ -119,6 +119,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - http-server: a failing FML action (creating an instance, running a behaviour, a terminal command) answers a JSON error (kind, key, message, FML location and stack) with status 400 for an FML error, 500 for an internal error and 409 for a behaviour that is not enabled, and saves nothing (CORE-F-11)
 - http-server: a failed assertion of the terminal answers the kind "Assertion failed" (CORE-F-11)
 - http-server: an assignation of a behaviour accepts the name of an argument and `this.name` for a property (CORE-F-14)
+- http-server: a VirtualModel instance is created and described with its name only, without title (CORE-F-33)
 - gina-http, the HTTP bridge of the GINA technology adapter, is removed with it
 
 ## pamela-editor (2.0)
@@ -216,6 +217,9 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: an FML unit can no longer import a concept or another object of another unit by its identifier, which pointed to the wrong object once reloaded; validation reports such an import and asks to import the VirtualModel instead (CORE-D-103)
 - Fixed: generating a creation scheme for a new concept now produces the anonymous `create() { }` instead of `create::_create() { }`
 - FML editor: `New` menu entries are clearer: `Top-level VirtualModel` and `Contained VirtualModel` (FML unit icon with a "+"), `Use declaration` and `Type declaration` (moved from the advanced actions); `VirtualModel import` has the FML unit icon with the import arrow
+- `Instantiate` in the contextual menu of a VirtualModel (or its FML unit) creates an instance of it; the wizard asks for its name and folder (CORE-F-33)
+- `New > Virtual model instance` is renamed `New > Instantiate virtual model`, and its wizard "Instantiate virtual model"; the name of the instance is shown as its resource name (CORE-F-33)
+- A VirtualModel instance no longer has a title, only its name (the name of its file); the FML `virtualModelInstanceTitle` is removed (CORE-F-33)
 
 ## openflexo-diagram
 
@@ -231,6 +235,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The FML class diagram gives the browser of concepts its own drag and drop back when the diagram is hidden
 - Fixed: the concept list of "Create palette element binding" only offers concepts with a drop scheme (DIAGRAM-D-5)
 - "Create diagram virtual model" becomes the "FML-controlled diagram" template of the VirtualModel creation (new or existing diagram specification) (CORE-F-30)
+- The wizard creating an FML-controlled diagram instance no longer asks for a title (CORE-F-33)
 
 ## openflexo-integration-tests
 
