@@ -220,6 +220,10 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - `Instantiate` in the contextual menu of a VirtualModel (or its FML unit) creates an instance of it; the wizard asks for its name and folder (CORE-F-33)
 - `New > Virtual model instance` is renamed `New > Instantiate virtual model`, and its wizard "Instantiate virtual model"; the name of the instance is shown as its resource name (CORE-F-33)
 - A VirtualModel instance no longer has a title, only its name (the name of its file); the FML `virtualModelInstanceTitle` is removed (CORE-F-33)
+- FML language server: a standalone launcher `fml-lsp` that editors can start, over stdio or a socket (CORE-F-34)
+- Fixed: the FML language server now answers `shutdown`, and an editor's `exit` no longer stops the application that hosts the server (CORE-D-104)
+- Fixed: the FML language server no longer fails on save and configuration notifications sent by editors (CORE-D-105)
+- FML language server: the standalone server parses and validates the open FML units of the editor's folders and reports syntax errors, unresolved types and validation issues at their place (CORE-F-35, first phase)
 
 ## openflexo-diagram
 
