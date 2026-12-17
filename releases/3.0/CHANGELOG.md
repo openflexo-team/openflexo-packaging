@@ -226,6 +226,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: the standalone server parses and validates the open FML units of the editor's folders and reports syntax errors, unresolved types and validation issues at their place (CORE-F-35, first phase)
 - Fixed: an FML unit that uses a technology whose adapter is not installed now loads; its roles, behaviours and types of that technology are kept as written and reported as unresolved (CORE-D-106)
 - FML in VS Code: an extension (`openflexo-vscode`) starts the FML language server, shows its diagnostics, completion and hover, and colours FML (CORE-F-35)
+- FML language server: a program that includes it no longer opens a port by itself; the server is started explicitly, over stdio or a port chosen by the caller (CORE-F-36)
 
 ## openflexo-diagram
 
