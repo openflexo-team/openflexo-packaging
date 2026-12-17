@@ -109,6 +109,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - New dependency helper `p2ppTest()` for the test harness of p2pp
 - New dependency helper `xsom()` (XSOM, read by the XML adapter)
 - Version policy of the build plugins: build plugin 0.4, SableCC plugin 1.4.0, wrappers on Gradle 9 (BUILD-F-6)
+- Every technology adapter publishes a bundle of its jars for the FML language server, usable by any headless host built on the core (BUILD-F-10)
+- One version of slf4j in every build, so that an adapter cannot bring another one than the core's (BUILD-F-10)
 
 ## diana, openflexo-server, pamela-editor
 
@@ -227,6 +229,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: an FML unit that uses a technology whose adapter is not installed now loads; its roles, behaviours and types of that technology are kept as written and reported as unresolved (CORE-D-106)
 - FML in VS Code: an extension (`openflexo-vscode`) starts the FML language server, shows its diagnostics, completion and hover, and colours FML (CORE-F-35)
 - FML language server: a program that includes it no longer opens a port by itself; the server is started explicitly, over stdio or a port chosen by the caller (CORE-F-36)
+- FML language server: published as a distribution with a manifest for editor extensions, with `--version` (CORE-F-38)
+- FML language server: technology adapters are added to its start script through `FML_LSP_CLASSPATH`, and the adapters found are listed at startup (CORE-F-37)
 
 ## openflexo-diagram
 
