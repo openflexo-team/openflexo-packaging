@@ -409,6 +409,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The FML specification describes exceptions, `throw`, `try … catch … finally` and `throws` (CORE-F-11)
 - The FML specification states the containment rule of inheritance (a concept is declared in the container of each of its ancestors, events and exceptions included) and the container of an event or an exception (CORE-D-96)
 - The guide "Write a technology adapter" explains where an adapter sits in FML, its packages, its adapter class, its model slots and its tests
+- downloads.openflexo.org gets a home page in the style of the site, listing the release and continuous builds of Openflexo, Formose, PAMELA Editor and CTA, always up to date; the Downloads page and the footer link to it (WEB-F-20)
 
 ## Build infrastructure
 
