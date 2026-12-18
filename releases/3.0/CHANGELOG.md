@@ -232,6 +232,12 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: published as a distribution with a manifest for editor extensions, with `--version` (CORE-F-38)
 - FML language server: technology adapters are added to its start script through `FML_LSP_CLASSPATH`, and the adapters found are listed at startup (CORE-F-37)
 
+## openflexo-vscode
+
+- The FML extension embeds the language server and starts it with the Java 17 of the machine, with no setting (VSCODE-F-2)
+- Technology adapters come as extensions of their own (FML JSON, CSV, DocX, OWL); installing or disabling one restarts the server (VSCODE-F-1)
+- A Jenkins job builds and tests the extensions after each build of their adapters, and publishes them on demand to downloads.openflexo.org (VSCODE-F-3, VSCODE-F-4)
+
 ## openflexo-diagram
 
 - The pretty-print test of the diagram model slot expects the current node positions and the current FML of its resource again
