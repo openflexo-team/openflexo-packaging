@@ -20,6 +20,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: a model entity that failed to import broke every later import (PAMELA-D-5)
 - Fixed: `ModelExecutionException` lost the exception it wrapped and printed it (PAMELA-D-6)
 - Fixed: a concept with a `void` behaviour could not be cloned or copied (PAMELA-D-7)
+- Fixed: a validation report revalidated at each edit no longer accumulates listeners on the validated objects (PAMELA-D-10)
+- Fixed: "fix all" of a validation report no longer fails once a first fix has revalidated the objects of the other issues (PAMELA-D-11)
 - Version 2.0, requires Java 17 or later; documentation updated
 
 ## openflexo-utils (2.0)
@@ -93,6 +95,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - A failure of model code invoked by a widget (a button, setting a value, click and value-changed actions, table and browser actions) is handed to the controller (`FIBController.handleException`) instead of being printed (CORE-F-11)
 - A disabled browser element greys its label and shows its icon lightened, in its own colours (not greyed)
 - Fixed: a browser allowing external drag and drop no longer loses the drag and drop between its own elements (e.g. moving a concept into another in the FML editor, in containment mode); the external listener can be unregistered
+- Fixed: "fix all" of the validation dialog fixes every issue shown, including those that a first fix has revalidated (PAMELA-D-11)
 
 ## openflexo-buildplugin
 
@@ -231,6 +234,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: a program that includes it no longer opens a port by itself; the server is started explicitly, over stdio or a port chosen by the caller (CORE-F-36)
 - FML language server: published as a distribution with a manifest for editor extensions, with `--version` (CORE-F-38)
 - FML language server: technology adapters are added to its start script through `FML_LSP_CLASSPATH`, and the adapters found are listed at startup (CORE-F-37)
+- FML validation no longer warns about a concept without behaviour, deletion scheme or property; the FML editor and the language server show only the warnings that matter (CORE-D-108)
 
 ## openflexo-vscode
 
