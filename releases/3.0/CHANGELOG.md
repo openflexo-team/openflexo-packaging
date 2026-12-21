@@ -236,6 +236,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: technology adapters are added to its start script through `FML_LSP_CLASSPATH`, and the adapters found are listed at startup (CORE-F-37)
 - FML validation no longer warns about a concept without behaviour, deletion scheme or property; the FML editor and the language server show only the warnings that matter (CORE-D-108)
 - Fixed: the FML language server no longer writes `.metadata` files into the folders opened in the editor (CORE-D-107)
+- Code completion: a new module `fml-completion` holds the FML completion engine, used by the FML language server (the integrated editor follows); it proposes the keywords valid at the caret and, after a dot, the properties and behaviours of what precedes it (CORE-F-42)
+- FML language server: code completion answers from the engine, in the editor as you type: the keywords valid at the caret and the members of what precedes a dot, with their signature, a call to fill in and their description (CORE-F-42)
 - FML language server: a unit follows the units it imports: their unsaved buffers, their closing, and their files changed or created outside the editor (CORE-F-35, second phase)
 - FML language server: outline of a unit, hover with the type, place and documentation of what is under the cursor, go to definition of types, imports and the properties and behaviours of expressions; a request `fml/outline` gives the OpenFlexo nature of each object (CORE-F-35, third phase)
 
