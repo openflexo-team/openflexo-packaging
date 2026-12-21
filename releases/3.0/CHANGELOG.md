@@ -237,12 +237,14 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML validation no longer warns about a concept without behaviour, deletion scheme or property; the FML editor and the language server show only the warnings that matter (CORE-D-108)
 - Fixed: the FML language server no longer writes `.metadata` files into the folders opened in the editor (CORE-D-107)
 - FML language server: a unit follows the units it imports: their unsaved buffers, their closing, and their files changed or created outside the editor (CORE-F-35, second phase)
+- FML language server: outline of a unit, hover with the type, place and documentation of what is under the cursor, go to definition of types, imports and the properties and behaviours of expressions; a request `fml/outline` gives the OpenFlexo nature of each object (CORE-F-35, third phase)
 
 ## openflexo-vscode
 
 - The FML extension embeds the language server and starts it with the Java 17 of the machine, with no setting (VSCODE-F-2)
 - Technology adapters come as extensions of their own (FML JSON, CSV, DocX, OWL); installing or disabling one restarts the server (VSCODE-F-1)
 - A Jenkins job builds and tests the extensions after each build of their adapters, and publishes them on demand to downloads.openflexo.org (VSCODE-F-3, VSCODE-F-4)
+- A view "FML" in the Explorer shows the unit of the active editor with the icons and natures of OpenFlexo (concepts, roles, behaviours...); a click goes to the declaration (VSCODE-F-5)
 
 ## openflexo-diagram
 
