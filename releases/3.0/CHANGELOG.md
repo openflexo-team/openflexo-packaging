@@ -236,6 +236,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: technology adapters are added to its start script through `FML_LSP_CLASSPATH`, and the adapters found are listed at startup (CORE-F-37)
 - FML validation no longer warns about a concept without behaviour, deletion scheme or property; the FML editor and the language server show only the warnings that matter (CORE-D-108)
 - Fixed: the FML language server no longer writes `.metadata` files into the folders opened in the editor (CORE-D-107)
+- FML language server: a unit follows the units it imports: their unsaved buffers, their closing, and their files changed or created outside the editor (CORE-F-35, second phase)
 
 ## openflexo-vscode
 
