@@ -235,6 +235,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: published as a distribution with a manifest for editor extensions, with `--version` (CORE-F-38)
 - FML language server: technology adapters are added to its start script through `FML_LSP_CLASSPATH`, and the adapters found are listed at startup (CORE-F-37)
 - FML validation no longer warns about a concept without behaviour, deletion scheme or property; the FML editor and the language server show only the warnings that matter (CORE-D-108)
+- Fixed: the FML language server no longer writes `.metadata` files into the folders opened in the editor (CORE-D-107)
 
 ## openflexo-vscode
 
@@ -485,6 +486,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML editor: one contextual menu for the text and the FML objects: the actions of the object under the click, a submenu per enclosing behaviour, concept and virtual model, then the text and source commands; the inspector follows the caret (UI-F-6)
 - FML editor: a change made to the model elsewhere is undone from the text in one step; while the text has the focus the Edit menu acts on the text, and copying FML objects in a browser also copies their FML text (UI-F-6)
 - The folder chooser of the wizards no longer lists the directories of resources (VirtualModels, instances, projects); an open project is offered by its root; in the `Instantiate` wizard it shows folders only (UI-F-7)
+- Fixed: FML editor syntax highlighting no longer colors as keywords or types the segments of a qualified name in an `import` or `use` declaration (e.g. `model`, `String`)
 
 ## openflexo-packaging
 
