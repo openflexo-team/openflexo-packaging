@@ -240,6 +240,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: code completion answers from the engine, in the editor as you type: the keywords valid at the caret the members of what precedes a dot, with their signature, a call to fill in and their description, the names that begin a path (variables, arguments, properties) the type names where a type is written: concepts, imported models, Java imports, primitive types, the templates (concept, behaviours, `if`, `while`, `for` over each visible collection...), and the arguments of a call: the names that fit the parameter first, and the signature help of the language server, and the annotations after `@` (CORE-F-42)
 - FML language server: a unit follows the units it imports: their unsaved buffers, their closing, and their files changed or created outside the editor (CORE-F-35, second phase)
 - FML language server: outline of a unit, hover with the type, place and documentation of what is under the cursor, go to definition of types, imports and the properties and behaviours of expressions; a request `fml/outline` gives the OpenFlexo nature of each object (CORE-F-35, third phase)
+- Fixed: a `match … where (…)` criterion whose value is `null` selects the instances whose property is `null`, instead of being ignored (which could take any instance) (CORE-D-112)
 
 ## openflexo-vscode
 
