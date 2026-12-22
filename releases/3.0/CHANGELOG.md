@@ -242,6 +242,12 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: a unit follows the units it imports: their unsaved buffers, their closing, and their files changed or created outside the editor (CORE-F-35, second phase)
 - FML language server: outline of a unit, hover with the type, place and documentation of what is under the cursor, go to definition of types, imports and the properties and behaviours of expressions; a request `fml/outline` gives the OpenFlexo nature of each object (CORE-F-35, third phase)
 - Fixed: a `match … where (…)` criterion whose value is `null` selects the instances whose property is `null`, instead of being ignored (which could take any instance) (CORE-D-112)
+- FML language server: follows the folders added to and removed from the workspace (CORE-F-44).
+- FML language server: completion no longer waits for the workspace to load (CORE-D-116).
+- FML language server: a large workspace loads in seconds instead of a minute; hidden folders and `node_modules` are left out (CORE-D-117).
+- FML language server: the open file is analysed first, while the rest of the workspace loads (CORE-F-45).
+- FML language server: build output folders are no longer loaded as duplicate units (CORE-F-39).
+- FML language server: its distribution holds the colouring grammar and editing rules, shared by the editors (ECLIPSE-F-1).
 
 ## openflexo-vscode
 
@@ -249,6 +255,11 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Technology adapters come as extensions of their own (FML JSON, CSV, DocX, OWL); installing or disabling one restarts the server (VSCODE-F-1)
 - A Jenkins job builds and tests the extensions after each build of their adapters, and publishes them on demand to downloads.openflexo.org (VSCODE-F-3, VSCODE-F-4)
 - A view "FML" in the Explorer shows the unit of the active editor with the icons and natures of OpenFlexo (concepts, roles, behaviours...); a click goes to the declaration (VSCODE-F-5)
+
+## openflexo-eclipse
+
+- New: FML plug-in for Eclipse — diagnostics, completion, colouring, preferences and server restart, core FML only for now (ECLIPSE-F-1).
+- FML in Eclipse has the colours of VS Code, light and dark (ECLIPSE-F-6).
 
 ## openflexo-diagram
 
