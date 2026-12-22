@@ -237,7 +237,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML validation no longer warns about a concept without behaviour, deletion scheme or property; the FML editor and the language server show only the warnings that matter (CORE-D-108)
 - Fixed: the FML language server no longer writes `.metadata` files into the folders opened in the editor (CORE-D-107)
 - Code completion: a new module `fml-completion` holds the FML completion engine, used by the FML language server (the integrated editor follows); it proposes the keywords valid at the caret and, after a dot, the properties and behaviours of what precedes it (CORE-F-42)
-- FML language server: code completion answers from the engine, in the editor as you type: the keywords valid at the caret and the members of what precedes a dot, with their signature, a call to fill in and their description (CORE-F-42)
+- FML language server: code completion answers from the engine, in the editor as you type: the keywords valid at the caret the members of what precedes a dot, with their signature, a call to fill in and their description, the names that begin a path (variables, arguments, properties) the type names where a type is written: concepts, imported models, Java imports, primitive types, the templates (concept, behaviours, `if`, `while`, `for` over each visible collection...), and the arguments of a call: the names that fit the parameter first, and the signature help of the language server (CORE-F-42)
 - FML language server: a unit follows the units it imports: their unsaved buffers, their closing, and their files changed or created outside the editor (CORE-F-35, second phase)
 - FML language server: outline of a unit, hover with the type, place and documentation of what is under the cursor, go to definition of types, imports and the properties and behaviours of expressions; a request `fml/outline` gives the OpenFlexo nature of each object (CORE-F-35, third phase)
 
@@ -457,6 +457,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The application starts on Java runtimes without a `jmods` directory (JDK 25, some JREs); the class completion of the FML editor reads the runtime image (UI-D-3)
 - All repositories build with Gradle 9.8.2 (wrapper); the dependency helpers of the build plugin are no longer a project convention (`openflexo(name)` is `openflexoModule(name)`), the applications declare `application { mainClass }`
 - SableCC plugin 1.4.0: works with Gradle 9, and a parser can be generated several times in a row without error (SABLECC-D-1)
+- FML editor: code completion comes from the same engine as the language server, with context: the members of what precedes a dot with their signature and description, the names visible at the caret, the type names where a type is written, the keywords valid there (UI-F-5, CORE-F-42)
 - FML editor: annotations (`@Name`, `@a.b.Name`) are coloured; `String` and the eight primitive types are coloured as types, `create` and `delete` as keywords
 - Security updates: PDFBox 2.0.37, Vert.x 4.5, Kafka client 4.4 (needs a Kafka broker 2.1 or newer) Velocity 2.4 for the documentation generator and Jena 5.6 for OWL (BUILD-F-7)
 - Build plugin: the UI tests (`uiTest`) run again with Gradle 9 (they were silently skipped)
