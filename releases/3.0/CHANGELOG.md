@@ -249,6 +249,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: build output folders are no longer loaded as duplicate units (CORE-F-39).
 - FML language server: its distribution holds the colouring grammar and editing rules, shared by the editors (ECLIPSE-F-1).
 - FML in VS Code and Eclipse: a keyword in the qualified name of an import is no longer coloured, and annotations have their own colour (CORE-F-46).
+- Fixed: `instanceof` is coloured in VS Code and Eclipse, and is refused as the name of an object (CORE-D-120).
 
 ## openflexo-vscode
 
@@ -509,6 +510,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML editor: a change made to the model elsewhere is undone from the text in one step; while the text has the focus the Edit menu acts on the text, and copying FML objects in a browser also copies their FML text (UI-F-6)
 - The folder chooser of the wizards no longer lists the directories of resources (VirtualModels, instances, projects); an open project is offered by its root; in the `Instantiate` wizard it shows folders only (UI-F-7)
 - Fixed: FML editor syntax highlighting no longer colors as keywords or types the segments of a qualified name in an `import` or `use` declaration (e.g. `model`, `String`)
+- Fixed: FML editor: `action`, `receive` and `unmatched` are coloured as keywords (UI-D-10).
 
 ## openflexo-packaging
 
