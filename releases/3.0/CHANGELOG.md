@@ -475,6 +475,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 
 ## openflexo-ui
 
+- FML editor: the unused Java editing support is removed, the JDK classes are no longer indexed when FML is activated, and the broken Cmd+Shift+O shortcut is gone (UI-F-5)
 - The container of a concept can only be chosen, in the inspector, the creation wizard or by drag and drop, where the containment rule of inheritance allows it (UI-F-4)
 - Validate project is also available from the contextual menu of the project (CORE-F-13)
 - FML editor: selecting an object that spans several lines highlights only its identifier (concept, virtual model) or its signature (behaviour), and nothing for the compilation unit
