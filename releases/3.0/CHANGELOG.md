@@ -250,6 +250,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: its distribution holds the colouring grammar and editing rules, shared by the editors (ECLIPSE-F-1).
 - FML in VS Code and Eclipse: a keyword in the qualified name of an import is no longer coloured, and annotations have their own colour (CORE-F-46).
 - Fixed: `instanceof` is coloured in VS Code and Eclipse, and is refused as the name of an object (CORE-D-120).
+- Fixed: a path beginning with a parenthesed path, `(a.b).c`, no longer loses its beginning (CORE-D-121)
+- FML: in the `where` of a `select`, `.name` designates the property of the candidate, as `selected.name` (CORE-F-21)
 
 ## openflexo-vscode
 
@@ -264,6 +266,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML in Eclipse has the colours of VS Code, light and dark (ECLIPSE-F-6).
 - FML files open in an "FML Editor" and have the FML icon (ECLIPSE-F-5).
 - Technology adapters in Eclipse: FML JSON, FML CSV, FML DocX and FML OWL, installed separately, or built locally (ECLIPSE-F-2).
+- The Eclipse plug-in is built and tested on Jenkins, and installs and updates from downloads.openflexo.org (ECLIPSE-F-3).
 
 ## openflexo-diagram
 
@@ -449,6 +452,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - The guide "Write a technology adapter" explains where an adapter sits in FML, its packages, its adapter class, its model slots and its tests
 - downloads.openflexo.org gets a home page in the style of the site, listing the release and continuous builds of Openflexo, Formose, PAMELA Editor and CTA, always up to date; the Downloads page and the footer link to it (WEB-F-20)
 - The home page of downloads.openflexo.org and the Downloads page list FML for VS Code: the extension and its technology adapters, and the adapter bundles for other editors (WEB-F-21)
+- Downloads: a menu and one page per product, on openflexo.org and on downloads.openflexo.org (WEB-F-24)
 
 ## Build infrastructure
 
@@ -463,6 +467,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - xlsx, pptx, diagram: Apache POI 5.5 (was 3.17), also for the import of binary PowerPoint slides
 - openflexo-headless: the package embeds `flexo-foundation-rm` (the FML resources could not be loaded without it), and has a `migrateLegacyParameters` task that migrates FML to the new notation of the arguments of a behaviour (CORE-F-14)
 - Defects and features are now tracked as GitHub issues titled with their identifier (`CORE-D-87`, `PAMELA-F-3`…), the Markdown files being their local copy; one issue per entry, imported for the small repositories first
+- Continuous integration: `openflexo-core-3.0` compiles and publishes without waiting for its tests, which run in the new job `openflexo-core-3.0-test`; the core and UI jobs wait for their upstream jobs, to be built once per cascade
 
 ## openflexo-ui
 
