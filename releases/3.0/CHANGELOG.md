@@ -252,6 +252,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: `instanceof` is coloured in VS Code and Eclipse, and is refused as the name of an object (CORE-D-120).
 - Fixed: a path beginning with a parenthesed path, `(a.b).c`, no longer loses its beginning (CORE-D-121)
 - FML: in the `where` of a `select`, `.name` designates the property of the candidate, as `selected.name` (CORE-F-21)
+- FML: a `=` used to compare in a `where` works, and is reported as deprecated with a quick fix (CORE-D-123)
 
 ## openflexo-vscode
 
@@ -267,6 +268,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML files open in an "FML Editor" and have the FML icon (ECLIPSE-F-5).
 - Technology adapters in Eclipse: FML JSON, FML CSV, FML DocX and FML OWL, installed separately, or built locally (ECLIPSE-F-2).
 - The Eclipse plug-in is built and tested on Jenkins, and installs and updates from downloads.openflexo.org (ECLIPSE-F-3).
+- The Outline view of Eclipse shows a FML unit with the natures and the icons of OpenFlexo (ECLIPSE-F-4).
 
 ## openflexo-diagram
 
@@ -453,6 +455,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - downloads.openflexo.org gets a home page in the style of the site, listing the release and continuous builds of Openflexo, Formose, PAMELA Editor and CTA, always up to date; the Downloads page and the footer link to it (WEB-F-20)
 - The home page of downloads.openflexo.org and the Downloads page list FML for VS Code: the extension and its technology adapters, and the adapter bundles for other editors (WEB-F-21)
 - Downloads: a menu and one page per product, on openflexo.org and on downloads.openflexo.org (WEB-F-24)
+- Fixed: on the Downloads pages, the links to the continuous builds of 3.0 were dead and the contents of its packages out of date (WEB-D-9)
 
 ## Build infrastructure
 
