@@ -251,6 +251,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML in VS Code and Eclipse: a keyword in the qualified name of an import is no longer coloured, and annotations have their own colour (CORE-F-46).
 - Fixed: `instanceof` is coloured in VS Code and Eclipse, and is refused as the name of an object (CORE-D-120).
 - Fixed: a unit that uses a technology without its `use` declaration could fail to load; the error now names the missing declaration (CORE-D-119).
+- FML completion: a class that the unit only writes with its full name comes with its import (CORE-F-39).
 - Fixed: a path beginning with a parenthesed path, `(a.b).c`, no longer loses its beginning (CORE-D-121)
 - FML: in the `where` of a `select`, `.name` designates the property of the candidate, as `selected.name` (CORE-F-21)
 - FML: a `=` used to compare in a `where` works, and is reported as deprecated with a quick fix (CORE-D-123)
