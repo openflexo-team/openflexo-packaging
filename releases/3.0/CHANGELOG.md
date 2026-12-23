@@ -258,9 +258,10 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 
 ## openflexo-eclipse
 
-- New: FML plug-in for Eclipse — diagnostics, completion, colouring, preferences and server restart, core FML only for now (ECLIPSE-F-1).
+- New: FML plug-in for Eclipse — diagnostics, completion, colouring, preferences and server restart (ECLIPSE-F-1).
 - FML in Eclipse has the colours of VS Code, light and dark (ECLIPSE-F-6).
 - FML files open in an "FML Editor" and have the FML icon (ECLIPSE-F-5).
+- Technology adapters in Eclipse: FML JSON, FML CSV, FML DocX and FML OWL, installed separately, or built locally (ECLIPSE-F-2).
 
 ## openflexo-diagram
 
