@@ -248,6 +248,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - FML language server: the open file is analysed first, while the rest of the workspace loads (CORE-F-45).
 - FML language server: build output folders are no longer loaded as duplicate units (CORE-F-39).
 - FML language server: its distribution holds the colouring grammar and editing rules, shared by the editors (ECLIPSE-F-1).
+- FML in VS Code and Eclipse: a keyword in the qualified name of an import is no longer coloured, and annotations have their own colour (CORE-F-46).
 
 ## openflexo-vscode
 
