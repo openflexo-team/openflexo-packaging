@@ -22,6 +22,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: a concept with a `void` behaviour could not be cloned or copied (PAMELA-D-7)
 - Fixed: a validation report revalidated at each edit no longer accumulates listeners on the validated objects (PAMELA-D-10)
 - Fixed: "fix all" of a validation report no longer fails once a first fix has revalidated the objects of the other issues (PAMELA-D-11)
+- Fixed: applying the text of an FML unit no longer fails when it refers to ontology or EMF elements (PAMELA-D-15)
+- Fixed: applying the text of an FML unit that uses several other units no longer overflows the stack nor takes very long (PAMELA-D-14)
 - Version 2.0, requires Java 17 or later; documentation updated
 
 ## openflexo-utils (2.0)
