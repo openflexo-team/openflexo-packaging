@@ -24,6 +24,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: "fix all" of a validation report no longer fails once a first fix has revalidated the objects of the other issues (PAMELA-D-11)
 - Fixed: applying the text of an FML unit no longer fails when it refers to ontology or EMF elements (PAMELA-D-15)
 - Fixed: applying the text of an FML unit that uses several other units no longer overflows the stack nor takes very long (PAMELA-D-14)
+- Fixed: after an edit of its text, an FML concept is no longer mistaken for a similar one of the same model (PAMELA-D-18)
 - Version 2.0, requires Java 17 or later; documentation updated
 
 ## openflexo-utils (2.0)
@@ -257,6 +258,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: a path beginning with a parenthesed path, `(a.b).c`, no longer loses its beginning (CORE-D-121)
 - FML: in the `where` of a `select`, `.name` designates the property of the candidate, as `selected.name` (CORE-F-21)
 - FML: a `=` used to compare in a `where` works, and is reported as deprecated with a quick fix (CORE-D-123)
+- Fixed: a technology adapter that cannot be loaded no longer stops the FML language server: it is reported, and the others work (CORE-D-126)
+- Fixed: a unit that uses a model slot its adapter does not declare no longer prevents its whole folder from loading (CORE-D-125)
 
 ## openflexo-vscode
 
@@ -264,6 +267,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Technology adapters come as extensions of their own (FML JSON, CSV, DocX, OWL); installing or disabling one restarts the server (VSCODE-F-1)
 - A Jenkins job builds and tests the extensions after each build of their adapters, and publishes them on demand to downloads.openflexo.org (VSCODE-F-3, VSCODE-F-4)
 - A view "FML" in the Explorer shows the unit of the active editor with the icons and natures of OpenFlexo (concepts, roles, behaviours...); a click goes to the declaration (VSCODE-F-5)
+- Every technology adapter has its extension: 21 instead of 4, with XLSX, PPTX, XML, EMF, JDBC, Diagram, Markdown, REST... (VSCODE-F-6)
+- A single catalogue describes the adapters delivered in VS Code and Eclipse; all of them are tested together on the language server (VSCODE-F-6)
 
 ## openflexo-eclipse
 
@@ -273,6 +278,7 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Technology adapters in Eclipse: FML JSON, FML CSV, FML DocX and FML OWL, installed separately, or built locally (ECLIPSE-F-2).
 - The Eclipse plug-in is built and tested on Jenkins, and installs and updates from downloads.openflexo.org (ECLIPSE-F-3).
 - The Outline view of Eclipse shows a FML unit with the natures and the icons of OpenFlexo (ECLIPSE-F-4).
+- Every technology adapter has its feature: 21 instead of 4 (ECLIPSE-F-7).
 
 ## openflexo-diagram
 
