@@ -25,6 +25,8 @@ What changed since 2.99, one line per change, by repository. Identifiers in pare
 - Fixed: applying the text of an FML unit no longer fails when it refers to ontology or EMF elements (PAMELA-D-15)
 - Fixed: applying the text of an FML unit that uses several other units no longer overflows the stack nor takes very long (PAMELA-D-14)
 - Fixed: after an edit of its text, an FML concept is no longer mistaken for a similar one of the same model (PAMELA-D-18)
+- Fixed: an element added at the head of an FML text is at its place in the model (PAMELA-D-17)
+- A property can be left out of the comparison that recognises the objects of an updated list (`@Getter(distanceWeight = 0)`), or identify its object (`@Getter(isIdentifier = true)`) (PAMELA-F-6)
 - Version 2.0, requires Java 17 or later; documentation updated
 
 ## openflexo-utils (2.0)
